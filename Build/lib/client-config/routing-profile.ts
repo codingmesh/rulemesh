@@ -16,7 +16,7 @@ const serviceOrder = [
   'telegram', 'telegram.no-resolve', 'discord', 'whatsapp', 'instagram', 'facebook', 'reddit', 'youtube', 'netflix',
   'disney', 'hbo', 'primevideo', 'twitch', 'tiktok', 'spotify', 'bilibili-intl', 'bilibili', 'apple-cn', 'apple_cn',
   'icloud', 'apple-music', 'apple-tv', 'google-fcm', 'onedrive', 'microsoft_cdn', 'npm', 'python', 'docker', 'github',
-  'gitlab', 'jetbrains', 'developer', 'steam-cn', 'game-download', 'game-downloads', 'steam', 'epic-games', 'playstation',
+  'gitlab', 'jetbrains', 'developer', 'game-download', 'game-downloads', 'steam-cn', 'steam', 'epic-games', 'playstation',
   'xbox', 'nintendo', 'stream', 'stream_us', 'stream_eu', 'stream_hk', 'stream_tw', 'stream_jp', 'stream_kr'
 ];
 const platformOrder = ['downloads', 'apple', 'google', 'microsoft', 'aws', 'digitalocean', 'cloudflare', 'games', 'download', 'cdn', 'speedtest', 'cloudmounter'];

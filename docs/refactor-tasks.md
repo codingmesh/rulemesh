@@ -44,3 +44,5 @@
 2026-12-02 共享分类维护：注册 Meta、Cursor、OpenRouter 规则源，将可共享域名补充写入 overrides，移除通用 AI 对 api.github.com 的归类。公共模板为 Grok、X、Meta、Copilot、Perplexity、Cursor、OpenRouter 设独立分类；地区流媒体先于云/CDN 分类。来源目录、68 个既有及扩展回归用例、build-common、build-client-config 和新增分类四端产物本地检查通过。未发布，未进行客户端联网验收。
 
 2026-12-02 整体复审：收紧通用 AI 对 openai 字样和 Gemini 指定客户端主机的匹配。共享域名更新、模板及四端输出通过本地检查。使用私人 Shadowrocket 配置及本地产物按纯域名顺序验收，49 个常规和反例样本、1239 个重点类别域名样本通过；未切换运行中的客户端。
+
+2026-12-02 发布前双轴审查复核：Copilot 增加正式入口及社区归类的 staging 域名，游戏下载优先于宽泛游戏平台和 Steam 国内类别。四端生成、68 项测试、个人配置离线域名样本 62 + 1239 均通过；不涉及线上客户端切换。

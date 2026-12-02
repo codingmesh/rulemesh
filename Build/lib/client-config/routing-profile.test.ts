@@ -18,7 +18,7 @@ describe('client routing profile', () => {
       ['copilot', 'github'], ['copilot', 'microsoft'], ['apple-intelligence', 'apple'],
       ['youtube', 'google'], ['netflix', 'stream'], ['apple-cn', 'apple'], ['apple_cn', 'apple'],
       ['steam-cn', 'steam'], ['game-download', 'steam'], ['game-downloads', 'games'], ['github', 'cloudflare'],
-      ['stream_us', 'cloudflare'], ['stream_tw', 'china'], ['direct', 'downloads'], ['private', 'global'], ['china', 'global']
+      ['game-downloads', 'epic-games'], ['game-download', 'steam-cn'], ['stream_us', 'cloudflare'], ['stream_tw', 'china'], ['direct', 'downloads'], ['private', 'global'], ['china', 'global']
     ];
     const order = orderedCategories(new Set(priorityPairs.flat()), false);
     for (let i = 0, len = priorityPairs.length; i < len; i++) {
