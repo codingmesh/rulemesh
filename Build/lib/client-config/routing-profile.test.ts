@@ -14,10 +14,11 @@ describe('client routing profile', () => {
     // independent priority pairs avoids mirroring the renderer's own order.
     const priorityPairs = [
       ['anthropic', 'ai-other'], ['openai', 'ai-other'], ['gemini', 'google'],
+      ['xai', 'twitter'], ['meta', 'ai-other'], ['cursor', 'ai-other'], ['openrouter', 'ai-other'],
       ['copilot', 'github'], ['copilot', 'microsoft'], ['apple-intelligence', 'apple'],
       ['youtube', 'google'], ['netflix', 'stream'], ['apple-cn', 'apple'], ['apple_cn', 'apple'],
       ['steam-cn', 'steam'], ['game-download', 'steam'], ['game-downloads', 'games'], ['github', 'cloudflare'],
-      ['direct', 'downloads'], ['private', 'global'], ['china', 'global']
+      ['stream_us', 'cloudflare'], ['stream_tw', 'china'], ['direct', 'downloads'], ['private', 'global'], ['china', 'global']
     ];
     const order = orderedCategories(new Set(priorityPairs.flat()), false);
     for (let i = 0, len = priorityPairs.length; i < len; i++) {

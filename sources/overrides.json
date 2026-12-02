@@ -91,6 +91,118 @@
       "reason": "Exact optional telemetry host; keep existing ISP routing without matching the whole shared telemetry provider",
       "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/anthropic.list",
       "checkedAt": "2026-11-09"
+    },
+    {
+      "category": "anthropic",
+      "value": "anthropic.statuspage.io",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://anthropic.statuspage.io/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "openai",
+      "value": ".openai.org",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/openai.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "openai",
+      "value": "o33249.ingest.us.sentry.io",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/openai.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "gemini",
+      "value": "appsgenaiserver-pa.clients.google.com",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/google-gemini.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "gemini",
+      "value": "appsgenaiserver-pa.clients6.google.com",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/google-gemini.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "gemini",
+      "value": "appsgenaiserver-pa.googleapis.com",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/google-gemini.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "gemini",
+      "value": ".gemma.ai",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/google-gemini.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "xai",
+      "value": ".grokbot.com",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/xai.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "meta",
+      "value": ".meta.ai",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/meta.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "meta",
+      "value": ".threads.com",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/meta.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "meta",
+      "value": ".threads.net",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/meta.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "meta",
+      "value": ".messenger.com",
+      "reason": "Service-specific routing coverage reviewed on 2026-12-02",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/meta.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "copilot",
+      "value": ".copilot.microsoft.com",
+      "reason": "Route dedicated service domains ahead of broader product categories",
+      "evidence": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-requirements",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "copilot",
+      "value": ".copilot.cloud.microsoft",
+      "reason": "Route dedicated service domains ahead of broader product categories",
+      "evidence": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-requirements",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "meta",
+      "value": ".metaaiusercontent.com",
+      "reason": "Route dedicated service domains ahead of broader product categories",
+      "evidence": "https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/meta.list",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "category": "openai",
+      "value": "cdn.openaimerge.com",
+      "reason": "OpenAI lists this dedicated CDN host for ChatGPT",
+      "evidence": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+      "checkedAt": "2026-12-02"
     }
   ],
   "remove": []

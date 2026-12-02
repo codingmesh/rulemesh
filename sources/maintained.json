@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "manual": [],
+  "manual": [{ "path": "Source/domainset/openrouter.conf", "license": "AGPL-3.0-only", "maintenance": "Service-specific scope from https://openrouter.ai/docs/api/reference/overview" }],
   "inherited": {
     "revision": "6172daf80ac3f9a1d2dbdb9ad6b559554aa8ac62",
     "license": "AGPL-3.0",

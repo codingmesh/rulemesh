@@ -40,3 +40,7 @@
 2026-10-12 README/配置页优化：内联折叠二维码、整理操作与字体/按钮层级、精简重复说明；四客户端切换、复制、键盘、表单Enter、320–1280px和两主题a11y验证通过。规则/配置字节对照未变，未新增样式单测或扩大原生设备验收；具体证据见项目验收记录P05。
 
 2026-11-09 Anthropic 社区/官方资料核对：Source/domainset/anthropic.conf 与 sources/overrides.json 增补12项（9个社区后缀、3个精确遥测主机），共22项；来源目录校验、既有override回归3项和build-common生成通过。小火箭原生生成格式及新增条目覆盖检查通过；现用两条Anthropic RULE-SET仍指固定ISP，未改配置、未发布、未刷新客户端。X站内搜索连接失败，无可核实原帖；研究与边界见anthropic-domains-research-20261109.md。不是全站发布验收。
+
+2026-12-02 共享分类维护：注册 Meta、Cursor、OpenRouter 规则源，将可共享域名补充写入 overrides，移除通用 AI 对 api.github.com 的归类。公共模板为 Grok、X、Meta、Copilot、Perplexity、Cursor、OpenRouter 设独立分类；地区流媒体先于云/CDN 分类。来源目录、68 个既有及扩展回归用例、build-common、build-client-config 和新增分类四端产物本地检查通过。未发布，未进行客户端联网验收。
+
+2026-12-02 整体复审：收紧通用 AI 对 openai 字样和 Gemini 指定客户端主机的匹配。共享域名更新、模板及四端输出通过本地检查。使用私人 Shadowrocket 配置及本地产物按纯域名顺序验收，49 个常规和反例样本、1239 个重点类别域名样本通过；未切换运行中的客户端。

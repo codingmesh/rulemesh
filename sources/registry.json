@@ -77,6 +77,11 @@
       "license": "GPL-3.0"
     },
     {
+      "category": "cursor",
+      "path": "geo/geosite/cursor.list",
+      "license": "GPL-3.0"
+    },
+    {
       "category": "developer",
       "path": "geo/geosite/category-dev.list",
       "license": "GPL-3.0"
@@ -159,6 +164,11 @@
     {
       "category": "jetbrains",
       "path": "geo/geosite/jetbrains.list",
+      "license": "GPL-3.0"
+    },
+    {
+      "category": "meta",
+      "path": "geo/geosite/meta.list",
       "license": "GPL-3.0"
     },
     {
