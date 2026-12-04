@@ -13,7 +13,7 @@ describe('client routing profile', () => {
     // These overlaps cross service, platform and domestic boundaries. Checking
     // independent priority pairs avoids mirroring the renderer's own order.
     const priorityPairs = [
-      ['anthropic', 'ai-other'], ['openai', 'ai-other'], ['gemini', 'google'],
+      ['anthropic', 'ai-other'], ['openai', 'ai-other'], ['openai-api.no-resolve', 'ai'], ['gemini', 'google'],
       ['xai', 'twitter'], ['meta', 'ai-other'], ['cursor', 'ai-other'], ['openrouter', 'ai-other'],
       ['copilot', 'github'], ['copilot', 'microsoft'], ['apple-intelligence', 'apple'],
       ['youtube', 'google'], ['netflix', 'stream'], ['apple-cn', 'apple'], ['apple_cn', 'apple'],
@@ -38,5 +38,6 @@ describe('client routing profile', () => {
 
   it('requires every published category to have an explicit policy or standalone role', () => {
     expect(unmappedCategories(new Set(['anthropic', 'clash_fake_ip_filter', 'forgotten']))).toEqual(['forgotten']);
+    expect(policyFor('openai-api.no-resolve')).toEqual('openai');
   });
 });

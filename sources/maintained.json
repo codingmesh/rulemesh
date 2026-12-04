@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "manual": [{ "path": "Source/domainset/openrouter.conf", "license": "AGPL-3.0-only", "maintenance": "Service-specific scope from https://openrouter.ai/docs/api/reference/overview" }],
+  "manual": [
+    { "path": "Source/domainset/openrouter.conf", "license": "AGPL-3.0-only", "maintenance": "Service-specific scope from https://openrouter.ai/docs/api/reference/overview" },
+    {
+      "path": "Source/ip/openai-api.no-resolve.conf",
+      "license": "network-facts",
+      "maintenance": "User-maintained exact IPv4 and IPv6 DNS observations for api.openai.com, checked 2026-12-04 with Google Public DNS and Cloudflare DoH; kept separate from the OpenAI voice snapshot. Recheck before changing this list."
+    }
+  ],
   "inherited": {
     "revision": "6172daf80ac3f9a1d2dbdb9ad6b559554aa8ac62",
     "license": "AGPL-3.0",

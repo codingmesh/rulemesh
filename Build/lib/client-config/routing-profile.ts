@@ -12,7 +12,7 @@ export interface PolicyGroup {
 export const partitions: Partition[] = ['domainset', 'non_ip', 'ip'];
 
 const serviceOrder = [
-  'anthropic', 'openai', 'openai.no-resolve', 'gemini', 'copilot', 'xai', 'perplexity', 'apple-intelligence', 'apple_intelligence', 'cursor', 'openrouter', 'twitter', 'meta', 'ai-other', 'ai',
+  'anthropic', 'openai', 'openai-api.no-resolve', 'openai.no-resolve', 'gemini', 'copilot', 'xai', 'perplexity', 'apple-intelligence', 'apple_intelligence', 'cursor', 'openrouter', 'twitter', 'meta', 'ai-other', 'ai',
   'telegram', 'telegram.no-resolve', 'discord', 'whatsapp', 'instagram', 'facebook', 'reddit', 'youtube', 'netflix',
   'disney', 'hbo', 'primevideo', 'twitch', 'tiktok', 'spotify', 'bilibili-intl', 'bilibili', 'apple-cn', 'apple_cn',
   'icloud', 'apple-music', 'apple-tv', 'google-fcm', 'onedrive', 'microsoft_cdn', 'npm', 'python', 'docker', 'github',
@@ -32,7 +32,7 @@ const genericOrder = ['cdn-global', 'global', 'global_plus'];
 export const policyGroups: PolicyGroup[] = [
   { id: 'ai', categories: [], defaultPolicy: 'PROXY' },
   { id: 'anthropic', categories: ['anthropic'], defaultPolicy: 'PROXY', parent: 'ai' },
-  { id: 'openai', categories: ['openai', 'openai.no-resolve'], defaultPolicy: 'PROXY', parent: 'ai' },
+  { id: 'openai', categories: ['openai', 'openai-api.no-resolve', 'openai.no-resolve'], defaultPolicy: 'PROXY', parent: 'ai' },
   { id: 'gemini', categories: ['gemini'], defaultPolicy: 'PROXY', parent: 'ai' },
   { id: 'grok', categories: ['xai'], defaultPolicy: 'PROXY', parent: 'ai' },
   { id: 'copilot', categories: ['copilot'], defaultPolicy: 'PROXY', parent: 'ai' },
